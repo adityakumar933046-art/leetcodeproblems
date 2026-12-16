@@ -377,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0020-valid-parentheses) |
 | [0224-basic-calculator](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0227-basic-calculator-ii) |
+| [0402-remove-k-digits](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -435,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0402-remove-k-digits) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 ## Segment Tree
@@ -549,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0301-remove-invalid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0387-first-unique-character-in-a-string) |
+| [0402-remove-k-digits](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityakumar933046-art/leetcodeproblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
